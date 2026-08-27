@@ -184,12 +184,12 @@ echo $PATH            # where bash looks for programs
 
 ## Shell Shortcuts
 
-| Shortcut  | What it does                 |
-| --------- | ---------------------------- |
-| `Ctrl+C`  | Kill current running command |
-| `Ctrl+R`  | Search command history       |
-| `!!`      | Re-run last command          |
-| `history` | Show last 500 commands       |
+| Shortcut  | What it does                            |
+| --------- | --------------------------------------- |
+| `Ctrl+C`  | Kill current running command            |
+| `Ctrl+R`  | Search command history                  |
+| `!!`      | Re-run last command                     |
+| `history` | Show the commands history (default 500) |
 
 ## Real-World Connections
 
